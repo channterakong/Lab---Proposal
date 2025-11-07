@@ -1,0 +1,40 @@
+# Proposal
+
+## What will (likely) be the title of your project?
+
+Dream Exploration (maybe)
+
+
+## In just a sentence or two, summarize your project. (E.g., "A website that lets you buy and sell stocks.")
+
+A 2D top-down exploration game, built in Python with the Pygame library, where the player explores surreal dream worlds to collect items and unlock an ending.
+
+## In a paragraph or more, detail your project. What will your software do? What features will it have? How will it be executed?
+
+This project will be a 2D exploration game inspired by Yume Nikki / Undertale. This game will be built using the Pygame library with Python. The core gameplay begins in a central "hub" room, featuring several doors each acting as portals to unique "dream worlds" such as a forest, maze, desert. The player will need to navigate their character through these worlds.
+
+## If planning to combine 1051's final project with another course's final project, with which other course? And which aspect(s) of your proposed project would relate to 1051, and which aspect(s) would relate to the other course?
+
+I ma not planning to combine with another course.
+
+## If planning to collaborate with 1 or 2 classmates for the final project, list their names, email addresses, and the names of their assigned TAs below.
+
+I am working solo.
+
+## In the world of software, most everything takes longer to implement than you expect. And so it's not uncommon to accomplish less in a fixed amount of time than you hope.
+
+### In a sentence (or list of features), define a GOOD outcome for your final project. I.e., what WILL you accomplish no matter what?
+
+A player character can walk around a single "hub" room and one other "dream" room. The player can collide with walls and move between the two rooms using a door.
+
+### In a sentence (or list of features), define a BETTER outcome for your final project. I.e., what do you THINK you can accomplish before the final project's deadline?
+
+A complete game loop with a hub world and 3-5 distinct dream levels. Each level will have one unique item to collect, which is added to a functioning inventory. A final win condition is implemented (e.g., collecting all items and reaching an exit).
+
+### In a sentence (or list of features), define a BEST outcome for your final project. I.e., what do you HOPE to accomplish before the final project's deadline?
+
+In addition to "better" outcome, I hope to add NPC characters the player can interact with, title screen, sound effects, background music.
+
+## In a paragraph or more, outline your next steps. What new skills will you need to acquire? What topics will you need to research? If working with one of two classmates, who will do what?
+
+My first step is to learn the Pygame library, using online tutorials, setup game window, and handle user input, and drawing images like the player and background. Once I have the player moving I will implement collision detection for walls, then the games architecture, using variable and if statements and drawing the correct background, and finally the inventory system.
